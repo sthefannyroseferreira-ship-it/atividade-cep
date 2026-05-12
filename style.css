@@ -1,0 +1,21 @@
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    margin: 55px;
+}
+
+.container{
+
+}
+
+.card {
+    border-radius: 15px;
+    border: none;
+    transition: transform 0.3s;
+}
+
+.text-capitalize {
+    text-transform: capitalize;
+}
+
